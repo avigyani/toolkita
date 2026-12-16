@@ -1,0 +1,32 @@
+# ToolKita
+
+Free calculators and tools for Filipino workers and students. All tools run client-side in the browser; no login.
+
+## Payroll & Benefits
+- [SSS Contribution Calculator] (https://avigyani.com/toolkita/tools/sss-contribution-calculator.html): Compute your 2026 SSS contribution: monthly salary credit, employee share (5%), employer share (10%) plus EC. Free, no login.
+- [PhilHealth Contribution Calculator] (https://avigyani.com/toolkita/tools/philhealth-contribution-calculator.html): Compute your 2026 PhilHealth premium: 5% of monthly basic salary, ₱10,000 floor and ₱100,000 ceiling, split equally with your employer.
+- [Pag-IBIG Contribution Calculator] (https://avigyani.com/toolkita/tools/pag-ibig-contribution-calculator.html): Compute your Pag-IBIG (HDMF) contribution: 2% of monthly compensation up to the ₱10,000 maximum fund salary — ₱200 from you, ₱200 from your employer.
+- [13th Month Pay Calculator] (https://avigyani.com/toolkita/tools/13th-month-pay-calculator.html): Compute your 13th month pay using the DOLE formula: total basic salary earned in the year divided by 12. For full-year, new-hire and resigned employees.
+- [Final Pay Calculator] (https://avigyani.com/toolkita/tools/final-pay-calculator.html): Estimate your final pay (last pay): unpaid salary, pro-rated 13th month pay and unused leave conversion. DOLE requires release within 30 days.
+- [Income Tax Calculator] (https://avigyani.com/toolkita/tools/income-tax-calculator.html): Compute Philippine income tax under the TRAIN law table (2023 onwards), after SSS, PhilHealth and Pag-IBIG deductions. See monthly withholding and take-home pay.
+- [ID Photo Maker (2x2 / 1x1)] (https://avigyani.com/toolkita/tools/id-photo-maker.html): Make a 2x2, 1x1 or passport-size (3.5x4.5 cm) ID picture from your photo at 300 dpi. Crop, zoom, download JPG or a 4R print sheet. No upload.
+- [GPA / GWA Calculator] (https://avigyani.com/toolkita/tools/gpa-calculator.html): Compute your GWA (general weighted average) on the Philippine 1.00–5.00 scale: enter each subject grade and units. 1.00 is excellent, 3.00 is passing.
+- [Age Calculator] (https://avigyani.com/toolkita/tools/age-calculator.html): Calculate exact age from date of birth, or age on a specific date for school, exam, job and ID requirements. Free and private.
+- [Percentage Calculator] (https://avigyani.com/toolkita/tools/percentage-calculator.html): Free percentage calculator: what is X% of Y, percentage increase or decrease, and what percent one number is of another. With peso examples.
+- [BMI Calculator] (https://avigyani.com/toolkita/tools/bmi-calculator.html): Compute your body mass index (BMI) from height and weight, with the standard WHO category. Free, private, metric and feet/inches friendly.
+- [Loan Calculator] (https://avigyani.com/toolkita/tools/loan-calculator.html): Compute monthly amortization, total interest and total payment for a peso loan (SSS, Pag-IBIG, bank or cooperative) from amount, rate and term.
+- [Image Compressor] (https://avigyani.com/toolkita/tools/image-compressor.html): Compress JPG, PNG and WebP images in your browser to meet upload size limits for government and school portals. No upload, no watermark.
+- [Image Resizer] (https://avigyani.com/toolkita/tools/image-resizer.html): Resize an image to exact pixel dimensions for ID photos, profile pictures and form uploads. Keep aspect ratio or stretch. Free, in your browser.
+- [Image to PDF] (https://avigyani.com/toolkita/tools/image-to-pdf.html): Convert JPG and PNG images into one PDF, one image per A4 or Letter page. Files are processed in your browser and never uploaded.
+- [PDF Merge] (https://avigyani.com/toolkita/tools/pdf-merge.html): Merge multiple PDF files into one PDF in your browser. No upload, no watermark, no page limit — ideal for application requirements.
+- [Unit Converter] (https://avigyani.com/toolkita/tools/unit-converter.html): Convert metres, feet, inches, centimetres, kilograms, pounds, Celsius and Fahrenheit instantly. Free online unit converter.
+- [Word Counter] (https://avigyani.com/toolkita/tools/word-counter.html): Count words, characters, sentences and paragraphs in your essay, thesis or article, with reading time. Free and private — text stays in your browser.
+- [Password Generator] (https://avigyani.com/toolkita/tools/password-generator.html): Generate strong random passwords in your browser using cryptographic randomness. Choose length and character types. Nothing is sent or stored.
+- [Take-Home Salary Calculator] (https://avigyani.com/toolkita/tools/salary-calculator.html): Compute your Philippine take-home pay: gross salary minus SSS, PhilHealth, Pag-IBIG and TRAIN law withholding tax. Monthly and per-cutoff amounts.
+
+## Site
+- [About](https://avigyani.com/toolkita/about.html)
+- [Contact](https://avigyani.com/toolkita/contact.html)
+- [Privacy Policy](https://avigyani.com/toolkita/privacy.html)
+- [Terms & Refund Policy](https://avigyani.com/toolkita/terms.html)
+- [FAQ](https://avigyani.com/toolkita/faq.html)
