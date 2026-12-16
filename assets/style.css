@@ -55,3 +55,9 @@ footer.site a{color:#fff;text-decoration:none;display:block;padding:4px 0}
 footer.site h3{color:#fcd116;margin-top:0}
 .copy{max-width:1080px;margin:0 auto;padding:0 18px 28px;font-size:14px;color:#bcd3ee}
 @media(max-width:640px){.tool{padding:18px}.hero{padding:30px 20px}nav.main{margin-left:0}}
+/* CLS fix 2026-12-16: reserve space for AdSense auto-ad units so fill/collapse does not shift content */
+html{scrollbar-gutter:stable}
+ins.adsbygoogle,.google-auto-placed{display:block;min-height:280px;margin:16px auto;max-width:100%;overflow:hidden}
+ins.adsbygoogle[data-ad-status="unfilled"]{display:none!important;min-height:0;margin:0}
+img{max-width:100%;height:auto}
+main{min-height:60svh}
