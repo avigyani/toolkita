@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en-PH">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PhilHealth Contribution Calculator 2026 – 5% Premium | ToolKita</title>
+<meta name="description" content="Compute your 2026 PhilHealth premium: 5% of monthly basic salary, ₱10,000 floor and ₱100,000 ceiling, split equally with your employer.">
+<link rel="canonical" href="https://avigyani.com/toolkita/tools/philhealth-contribution-calculator.html">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="PhilHealth Contribution Calculator 2026 – 5% Premium | ToolKita">
+<meta property="og:description" content="Compute your 2026 PhilHealth premium: 5% of monthly basic salary, ₱10,000 floor and ₱100,000 ceiling, split equally with your employer.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://avigyani.com/toolkita/tools/philhealth-contribution-calculator.html">
+<meta property="og:site_name" content="ToolKita">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="stylesheet" href="../assets/style.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2089759388986732" crossorigin="anonymous"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "PhilHealth Contribution Calculator", "url": "https://avigyani.com/toolkita/tools/philhealth-contribution-calculator.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "PHP"}, "description": "Compute your 2026 PhilHealth premium: 5% of monthly basic salary, ₱10,000 floor and ₱100,000 ceiling, split equally with your employer."}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the PhilHealth rate for 2026?", "acceptedAnswer": {"@type": "Answer", "text": "5% of monthly basic salary, with a ₱10,000 income floor and ₱100,000 ceiling. It is the final step of the RA 11223 schedule and was confirmed to continue in 2026."}}, {"@type": "Question", "name": "How much is deducted from my salary?", "acceptedAnswer": {"@type": "Answer", "text": "Half of the premium — 2.5% of your basic salary (within the floor and ceiling). Your employer pays the other half and must not deduct it from you."}}, {"@type": "Question", "name": "Do allowances and overtime increase my premium?", "acceptedAnswer": {"@type": "Answer", "text": "No. The premium is based on fixed monthly basic salary only; overtime, night differential, allowances, bonuses and 13th month pay are excluded."}}, {"@type": "Question", "name": "I am an OFW. How much do I pay?", "acceptedAnswer": {"@type": "Answer", "text": "Land-based OFWs are direct contributors and pay the full 5% of their declared monthly income, between ₱500 and ₱5,000 a month."}}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://avigyani.com/toolkita/"}, {"@type": "ListItem", "position": 2, "name": "Payroll & Benefits", "item": "https://avigyani.com/toolkita/categories/payroll-benefits.html"}, {"@type": "ListItem", "position": 3, "name": "PhilHealth Contribution Calculator", "item": "https://avigyani.com/toolkita/tools/philhealth-contribution-calculator.html"}]}</script>
+</head>
+<body>
+<header class="site"><div class="hwrap">
+<a class="logo" href="../index.html">Tool<span>Kita</span></a>
+<nav class="main" aria-label="Main"><a href="../categories/payroll-benefits.html">Payroll & Benefits</a><a href="../categories/calculators.html">Calculators</a><a href="../categories/image-pdf.html">Image & PDF</a><a href="../categories/text-more.html">Text & More</a><a href="../tools.html">All Tools</a></nav>
+</div></header>
+<main><p class="crumb"><a href="../index.html">Home</a> › <a href="../categories/payroll-benefits.html">Payroll & Benefits</a> › PhilHealth Contribution Calculator</p><div class="narrow">
+<h1>PhilHealth Contribution Calculator (2026)</h1>
+<p class="lead">PhilHealth takes 5% of your monthly basic salary. You and your employer each pay half — enter your salary to see your exact share.</p>
+<p>Under the Universal Health Care Act (Republic Act No. 11223), the PhilHealth premium reached its final scheduled rate of <strong>5% of monthly basic salary</strong> in 2024 and stays at 5% in 2026. The salary used is held between a <strong>₱10,000 floor</strong> and a <strong>₱100,000 ceiling</strong>, so the total premium is always between ₱500 and ₱5,000 a month.</p>
+<p>For employed members the premium is shared equally: at a ₱25,000 basic salary the premium is ₱1,250 — ₱625 from you and ₱625 from your employer. Self-paying members (self-employed, voluntary, land-based OFWs) pay the full 5% themselves.</p>
+<div class="tool"><div class="frow">
+<div class="field"><label for="salary">Monthly basic salary (₱)</label><input id="salary" type="number" min="0" step="any" value="25000" inputmode="decimal"></div>
+<div class="field"><label for="mtype">Member type</label><select id="mtype">
+<option value="employed">Employed (shared with employer)</option>
+<option value="self">Self-paying (self-employed / voluntary / OFW)</option></select></div></div>
+<button class="act" type="button" onclick="calcPH()">Compute PhilHealth premium</button>
+<div class="out" id="out" aria-live="polite"></div></div>
+<div class="source"><strong>Rates &amp; source (2026):</strong> 5% premium, ₱10,000 floor / ₱100,000 ceiling under RA 11223; confirmed for 2025 (PhilHealth Advisory No. 2025-0002) and continuing in 2026. Official site: <a href="https://www.philhealth.gov.ph" rel="noopener">philhealth.gov.ph</a>.</div>
+<h2>How to use this philhealth contribution calculator</h2><ol><li>Enter your monthly basic salary (not your gross pay with overtime and allowances).</li><li>Choose employed if your company deducts PhilHealth from your payslip, or self-paying if you remit on your own.</li><li>Your share is the amount that should appear as the PhilHealth deduction on your payslip.</li></ol>
+<h2>PhilHealth premium examples (2026)</h2>
+<table><tr><th>Monthly basic salary</th><th class="num">Total premium</th><th class="num">Employee</th><th class="num">Employer</th></tr>
+<tr><td>₱10,000 and below</td><td class="num">₱500.00</td><td class="num">₱250.00</td><td class="num">₱250.00</td></tr>
+<tr><td>₱20,000</td><td class="num">₱1,000.00</td><td class="num">₱500.00</td><td class="num">₱500.00</td></tr>
+<tr><td>₱30,000</td><td class="num">₱1,500.00</td><td class="num">₱750.00</td><td class="num">₱750.00</td></tr>
+<tr><td>₱50,000</td><td class="num">₱2,500.00</td><td class="num">₱1,250.00</td><td class="num">₱1,250.00</td></tr>
+<tr><td>₱100,000 and above</td><td class="num">₱5,000.00</td><td class="num">₱2,500.00</td><td class="num">₱2,500.00</td></tr></table>
+<p>Because of the ceiling, a raise above ₱100,000 basic salary no longer increases your PhilHealth deduction. Because of the floor, even a part-time salary below ₱10,000 is computed on ₱10,000.</p>
+<h2>Frequently asked questions</h2><div class="faq"><details><summary>What is the PhilHealth rate for 2026?</summary><p>5% of monthly basic salary, with a ₱10,000 income floor and ₱100,000 ceiling. It is the final step of the RA 11223 schedule and was confirmed to continue in 2026.</p></details><details><summary>How much is deducted from my salary?</summary><p>Half of the premium — 2.5% of your basic salary (within the floor and ceiling). Your employer pays the other half and must not deduct it from you.</p></details><details><summary>Do allowances and overtime increase my premium?</summary><p>No. The premium is based on fixed monthly basic salary only; overtime, night differential, allowances, bonuses and 13th month pay are excluded.</p></details><details><summary>I am an OFW. How much do I pay?</summary><p>Land-based OFWs are direct contributors and pay the full 5% of their declared monthly income, between ₱500 and ₱5,000 a month.</p></details></div>
+<div class="share" aria-label="Share this tool">
+<a href="https://www.facebook.com/sharer/sharer.php?u=" onclick="this.href+=encodeURIComponent(location.href)" target="_blank" rel="noopener">Share on Facebook</a>
+<a href="https://twitter.com/intent/tweet?text=PhilHealth%20Contribution%20Calculator&amp;url=" onclick="this.href+=encodeURIComponent(location.href)" target="_blank" rel="noopener">Share on X</a>
+<button type="button" id="copyLink">Copy link</button></div>
+<h2>Related tools</h2><div class="grid"><a class="card" href="sss-contribution-calculator.html"><span class="tag">Payroll & Benefits</span><h3>SSS Contribution Calculator</h3><p>Compute your 2026 SSS contribution: monthly salary credit, employee share (5%), employer share (10%) plus EC. Free, no login.</p></a><a class="card" href="pag-ibig-contribution-calculator.html"><span class="tag">Payroll & Benefits</span><h3>Pag-IBIG Contribution Calculator</h3><p>Compute your Pag-IBIG (HDMF) contribution: 2% of monthly compensation up to the ₱10,000 maximum fund salary — ₱200 from you, ₱200 from your employer.</p></a><a class="card" href="13th-month-pay-calculator.html"><span class="tag">Payroll & Benefits</span><h3>13th Month Pay Calculator</h3><p>Compute your 13th month pay using the DOLE formula: total basic salary earned in the year divided by 12. For full-year, new-hire and resigned employees.</p></a><a class="card" href="final-pay-calculator.html"><span class="tag">Payroll & Benefits</span><h3>Final Pay Calculator</h3><p>Estimate your final pay (last pay): unpaid salary, pro-rated 13th month pay and unused leave conversion. DOLE requires release within 30 days.</p></a></div>
+</div><script>
+function calcPH(){var s=num('salary'),t=document.getElementById('mtype').value;
+ var base=Math.min(100000,Math.max(10000,s)), total=base*0.05;
+ var p=[['Premium base (salary within \u20B110,000\u2013\u20B1100,000)',peso(base)],['Total monthly premium (5%)',peso(total)]];
+ if(t==='employed'){p.push(['Your share (2.5%)',peso(total/2)],['Employer share (2.5%)',peso(total/2)]);}
+ else{p.push(['You pay the full premium',peso(total)]);}
+ setOut('out','<p class="big">'+peso(t==='employed'?total/2:total)+' <span style="font-size:16px;font-weight:600">your monthly PhilHealth payment</span></p>'+rows(p)+
+ '<p class="note">Basic salary only: overtime, allowances, bonuses and 13th month pay are not part of the premium base.</p>');}
+calcPH();</script></main>
+<footer class="site"><div class="fwrap">
+<div><h3>ToolKita</h3><p>Free calculators and tools for Filipino workers, students and families. No login, no sign-up — everything runs in your browser.</p></div>
+<div><h3>Popular tools</h3><a href="../tools/sss-contribution-calculator.html">SSS Contribution Calculator</a><a href="../tools/philhealth-contribution-calculator.html">PhilHealth Contribution Calculator</a><a href="../tools/pag-ibig-contribution-calculator.html">Pag-IBIG Contribution Calculator</a><a href="../tools/13th-month-pay-calculator.html">13th Month Pay Calculator</a><a href="../tools/final-pay-calculator.html">Final Pay Calculator</a><a href="../tools/income-tax-calculator.html">Income Tax Calculator</a><a href="../tools/id-photo-maker.html">ID Photo Maker (2x2 / 1x1)</a><a href="../tools/gpa-calculator.html">GPA / GWA Calculator</a></div>
+<div><h3>Categories</h3><a href="../categories/payroll-benefits.html">Payroll & Benefits</a><a href="../categories/calculators.html">Calculators</a><a href="../categories/image-pdf.html">Image & PDF</a><a href="../categories/text-more.html">Text & More</a></div>
+<div><h3>Site</h3><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../faq.html">FAQ</a><a href="../privacy.html">Privacy Policy</a><a href="../terms.html">Terms &amp; Refund Policy</a></div>
+</div><p class="copy">© <span id="yr">2026</span> ToolKita. Estimates only — always confirm official amounts with SSS, PhilHealth, Pag-IBIG, BIR or DOLE.</p></footer>
+<script src="../assets/app.js" defer></script>
+</body></html>

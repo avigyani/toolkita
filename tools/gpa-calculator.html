@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en-PH">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GPA Calculator Philippines – GWA on the 1.00–5.00 Scale | ToolKita</title>
+<meta name="description" content="Compute your GWA (general weighted average) on the Philippine 1.00–5.00 scale: enter each subject grade and units. 1.00 is excellent, 3.00 is passing.">
+<link rel="canonical" href="https://avigyani.com/toolkita/tools/gpa-calculator.html">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="GPA Calculator Philippines – GWA on the 1.00–5.00 Scale | ToolKita">
+<meta property="og:description" content="Compute your GWA (general weighted average) on the Philippine 1.00–5.00 scale: enter each subject grade and units. 1.00 is excellent, 3.00 is passing.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://avigyani.com/toolkita/tools/gpa-calculator.html">
+<meta property="og:site_name" content="ToolKita">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="stylesheet" href="../assets/style.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2089759388986732" crossorigin="anonymous"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "GPA / GWA Calculator", "url": "https://avigyani.com/toolkita/tools/gpa-calculator.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "PHP"}, "description": "Compute your GWA (general weighted average) on the Philippine 1.00–5.00 scale: enter each subject grade and units. 1.00 is excellent, 3.00 is passing."}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How is GWA computed?", "acceptedAnswer": {"@type": "Answer", "text": "GWA = sum of (grade × units) for all subjects, divided by total units. A 5-unit subject therefore affects your average more than a 2-unit subject."}}, {"@type": "Question", "name": "Is 1.00 or 5.00 the highest grade?", "acceptedAnswer": {"@type": "Answer", "text": "1.00 is the highest (excellent) and 5.00 is a failing grade on the scale used by UP, UST, PUP and many Philippine universities."}}, {"@type": "Question", "name": "What does a grade of 4.00 mean?", "acceptedAnswer": {"@type": "Answer", "text": "It is a conditional grade, not yet a pass. At UP you take a removal exam within one academic year: pass and it becomes 3.00, fail (or skip) and it becomes 5.00."}}, {"@type": "Question", "name": "Are PE and NSTP included in GWA?", "acceptedAnswer": {"@type": "Answer", "text": "Most schools exclude PE/PATHFIT and NSTP from the GWA, but rules vary — check your student handbook and simply leave excluded subjects out of this calculator."}}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://avigyani.com/toolkita/"}, {"@type": "ListItem", "position": 2, "name": "Calculators", "item": "https://avigyani.com/toolkita/categories/calculators.html"}, {"@type": "ListItem", "position": 3, "name": "GPA / GWA Calculator", "item": "https://avigyani.com/toolkita/tools/gpa-calculator.html"}]}</script>
+</head>
+<body>
+<header class="site"><div class="hwrap">
+<a class="logo" href="../index.html">Tool<span>Kita</span></a>
+<nav class="main" aria-label="Main"><a href="../categories/payroll-benefits.html">Payroll & Benefits</a><a href="../categories/calculators.html">Calculators</a><a href="../categories/image-pdf.html">Image & PDF</a><a href="../categories/text-more.html">Text & More</a><a href="../tools.html">All Tools</a></nav>
+</div></header>
+<main><p class="crumb"><a href="../index.html">Home</a> › <a href="../categories/calculators.html">Calculators</a> › GPA / GWA Calculator</p><div class="narrow">
+<h1>GPA / GWA Calculator (1.00–5.00 Scale)</h1>
+<p class="lead">Enter your subject grades and units to get your general weighted average — remember, on this scale lower is better.</p>
+<p>Most Philippine colleges and universities (UP, UST, PUP and many others) grade on the <strong>1.00–5.00 scale</strong>: <strong>1.00 is excellent, 3.00 is the lowest passing grade, and 5.00 is a fail</strong>, in 0.25 steps. Your <strong>GWA (general weighted average)</strong> is each grade multiplied by the subject's units, added up, then divided by total units.</p>
+<p>Example: 1.50 in a 3-unit subject, 2.00 in another 3 units, and 1.75 in a 2-unit subject gives (4.5 + 6 + 3.5) ÷ 8 = <strong>1.75</strong>. Subjects graded only Pass/Fail, INC or dropped are normally excluded — leave them out here.</p>
+<div class="tool"><div id="rows"></div>
+<button class="sec" type="button" onclick="addRow()">+ Add subject</button>
+<button class="act" type="button" onclick="calcGWA()">Compute GWA</button>
+<div class="out" id="out" aria-live="polite"></div></div>
+<div class="source"><strong>Rates &amp; source (2026):</strong> 1.00–5.00 scale (1.00 excellent, 3.00 pass, 4.00 conditional, 5.00 fail) as used by UP and many Philippine universities; GWA = Σ(grade × units) ÷ Σ(units). Honors rules are per school.</div>
+<h2>How to use this gpa / gwa calculator</h2><ol><li>Add one row per subject with its grade (1.00–5.00) and units.</li><li>Exclude PE/NSTP, Pass/Fail, INC and dropped subjects if your school excludes them from GWA.</li><li>Read your weighted average — closer to 1.00 is better.</li></ol>
+<h2>The 1.00–5.00 grading scale</h2>
+<table><tr><th>Grade</th><th>Meaning</th></tr>
+<tr><td>1.00 – 1.25</td><td>Excellent</td></tr>
+<tr><td>1.50 – 1.75</td><td>Very good</td></tr>
+<tr><td>2.00 – 2.25</td><td>Good</td></tr>
+<tr><td>2.50 – 2.75</td><td>Satisfactory</td></tr>
+<tr><td>3.00</td><td>Pass (lowest passing grade)</td></tr>
+<tr><td>4.00</td><td>Conditional — must be removed by re-examination</td></tr>
+<tr><td>5.00</td><td>Fail</td></tr></table>
+<p>Some schools (DLSU, Ateneo, FEU) use the opposite 4.0 scale where higher is better. This calculator is for the 1.00–5.00 scale only; percentage cut-offs per grade also vary slightly by school.</p>
+<h2>Frequently asked questions</h2><div class="faq"><details><summary>How is GWA computed?</summary><p>GWA = sum of (grade × units) for all subjects, divided by total units. A 5-unit subject therefore affects your average more than a 2-unit subject.</p></details><details><summary>Is 1.00 or 5.00 the highest grade?</summary><p>1.00 is the highest (excellent) and 5.00 is a failing grade on the scale used by UP, UST, PUP and many Philippine universities.</p></details><details><summary>What does a grade of 4.00 mean?</summary><p>It is a conditional grade, not yet a pass. At UP you take a removal exam within one academic year: pass and it becomes 3.00, fail (or skip) and it becomes 5.00.</p></details><details><summary>Are PE and NSTP included in GWA?</summary><p>Most schools exclude PE/PATHFIT and NSTP from the GWA, but rules vary — check your student handbook and simply leave excluded subjects out of this calculator.</p></details></div>
+<div class="share" aria-label="Share this tool">
+<a href="https://www.facebook.com/sharer/sharer.php?u=" onclick="this.href+=encodeURIComponent(location.href)" target="_blank" rel="noopener">Share on Facebook</a>
+<a href="https://twitter.com/intent/tweet?text=GPA%20/%20GWA%20Calculator&amp;url=" onclick="this.href+=encodeURIComponent(location.href)" target="_blank" rel="noopener">Share on X</a>
+<button type="button" id="copyLink">Copy link</button></div>
+<h2>Related tools</h2><div class="grid"><a class="card" href="age-calculator.html"><span class="tag">Calculators</span><h3>Age Calculator</h3><p>Calculate exact age from date of birth, or age on a specific date for school, exam, job and ID requirements. Free and private.</p></a><a class="card" href="percentage-calculator.html"><span class="tag">Calculators</span><h3>Percentage Calculator</h3><p>Free percentage calculator: what is X% of Y, percentage increase or decrease, and what percent one number is of another. With peso examples.</p></a><a class="card" href="bmi-calculator.html"><span class="tag">Calculators</span><h3>BMI Calculator</h3><p>Compute your body mass index (BMI) from height and weight, with the standard WHO category. Free, private, metric and feet/inches friendly.</p></a><a class="card" href="loan-calculator.html"><span class="tag">Calculators</span><h3>Loan Calculator</h3><p>Compute monthly amortization, total interest and total payment for a peso loan (SSS, Pag-IBIG, bank or cooperative) from amount, rate and term.</p></a></div>
+</div><script>
+var GRADES=[1,1.25,1.5,1.75,2,2.25,2.5,2.75,3,4,5];
+function addRow(grade,units){var d=document.createElement('div');d.className='frow grow';
+ var opts=GRADES.map(function(g){return '<option value="'+g+'"'+(g===grade?' selected':'')+'>'+g.toFixed(2)+'</option>';}).join('');
+ d.innerHTML='<div class="field"><label>Subject (optional)</label><input type="text" placeholder="e.g. Math 101"></div>'+
+ '<div class="field"><label>Grade</label><select class="g">'+opts+'</select></div>'+
+ '<div class="field"><label>Units</label><input class="u" type="number" min="0" step="any" value="'+(units||3)+'" inputmode="decimal"></div>'+
+ '<div class="field"><label>&nbsp;</label><button class="sec" type="button" onclick="this.closest(\'.grow\').remove()">Remove</button></div>';
+ document.getElementById('rows').appendChild(d);}
+function meaning(g){if(g<=1.25)return 'Excellent';if(g<=1.75)return 'Very good';if(g<=2.25)return 'Good';
+ if(g<=2.75)return 'Satisfactory';if(g<=3)return 'Passing';if(g<5)return 'Conditional (4.00 must be removed)';return 'Failed';}
+function calcGWA(){var sum=0,units=0;
+ document.querySelectorAll('.grow').forEach(function(r){var g=parseFloat(r.querySelector('.g').value);
+  var u=parseFloat(r.querySelector('.u').value)||0;sum+=g*u;units+=u;});
+ if(!units){setOut('out','<p>Enter at least one subject with units.</p>');return;}
+ var gwa=sum/units;
+ setOut('out','<p class="big">'+gwa.toFixed(2)+' <span style="font-size:16px;font-weight:600">your GWA \u2014 '+meaning(gwa)+'</span></p>'+
+ rows([['Total units',units],['Sum of grade \u00D7 units',sum.toFixed(2)],['GWA',gwa.toFixed(4)]])+
+ '<p class="note">Latin honors cut-offs differ per school (UP: 1.20 summa, 1.45 magna, 1.75 cum laude). Confirm with your registrar.</p>');}
+addRow(1.5,3);addRow(2,3);addRow(1.75,2);calcGWA();</script></main>
+<footer class="site"><div class="fwrap">
+<div><h3>ToolKita</h3><p>Free calculators and tools for Filipino workers, students and families. No login, no sign-up — everything runs in your browser.</p></div>
+<div><h3>Popular tools</h3><a href="../tools/sss-contribution-calculator.html">SSS Contribution Calculator</a><a href="../tools/philhealth-contribution-calculator.html">PhilHealth Contribution Calculator</a><a href="../tools/pag-ibig-contribution-calculator.html">Pag-IBIG Contribution Calculator</a><a href="../tools/13th-month-pay-calculator.html">13th Month Pay Calculator</a><a href="../tools/final-pay-calculator.html">Final Pay Calculator</a><a href="../tools/income-tax-calculator.html">Income Tax Calculator</a><a href="../tools/id-photo-maker.html">ID Photo Maker (2x2 / 1x1)</a><a href="../tools/gpa-calculator.html">GPA / GWA Calculator</a></div>
+<div><h3>Categories</h3><a href="../categories/payroll-benefits.html">Payroll & Benefits</a><a href="../categories/calculators.html">Calculators</a><a href="../categories/image-pdf.html">Image & PDF</a><a href="../categories/text-more.html">Text & More</a></div>
+<div><h3>Site</h3><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../faq.html">FAQ</a><a href="../privacy.html">Privacy Policy</a><a href="../terms.html">Terms &amp; Refund Policy</a></div>
+</div><p class="copy">© <span id="yr">2026</span> ToolKita. Estimates only — always confirm official amounts with SSS, PhilHealth, Pag-IBIG, BIR or DOLE.</p></footer>
+<script src="../assets/app.js" defer></script>
+</body></html>

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en-PH">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2x2 &amp; 1x1 ID Photo Maker – Free, No Upload | ToolKita</title>
+<meta name="description" content="Make a 2x2, 1x1 or passport-size (3.5x4.5 cm) ID picture from your photo at 300 dpi. Crop, zoom, download JPG or a 4R print sheet. No upload.">
+<link rel="canonical" href="https://avigyani.com/toolkita/tools/id-photo-maker.html">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="2x2 &amp; 1x1 ID Photo Maker – Free, No Upload | ToolKita">
+<meta property="og:description" content="Make a 2x2, 1x1 or passport-size (3.5x4.5 cm) ID picture from your photo at 300 dpi. Crop, zoom, download JPG or a 4R print sheet. No upload.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://avigyani.com/toolkita/tools/id-photo-maker.html">
+<meta property="og:site_name" content="ToolKita">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="stylesheet" href="../assets/style.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2089759388986732" crossorigin="anonymous"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "ID Photo Maker (2x2 / 1x1)", "url": "https://avigyani.com/toolkita/tools/id-photo-maker.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "PHP"}, "description": "Make a 2x2, 1x1 or passport-size (3.5x4.5 cm) ID picture from your photo at 300 dpi. Crop, zoom, download JPG or a 4R print sheet. No upload."}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the size of a 2x2 picture in cm and pixels?", "acceptedAnswer": {"@type": "Answer", "text": "A 2x2 picture is 2×2 inches = 5.08×5.08 cm, which is 600×600 pixels at the standard 300 dpi print resolution."}}, {"@type": "Question", "name": "Is my photo uploaded to a server?", "acceptedAnswer": {"@type": "Answer", "text": "No. Cropping and resizing happen entirely in your browser with the Canvas API. Your photo never leaves your device."}}, {"@type": "Question", "name": "Can this change my background to white or blue?", "acceptedAnswer": {"@type": "Answer", "text": "The background fill covers empty edges when you zoom out. For an official plain background, take the photo against a plain light wall — that gives the cleanest result and avoids fake-looking cut-outs."}}, {"@type": "Question", "name": "How do I print the 4R sheet?", "acceptedAnswer": {"@type": "Answer", "text": "Download the sheet and print it at exactly 4×6 inches (4R) at 300 dpi with “actual size” / 100% scaling, then cut along the copies."}}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://avigyani.com/toolkita/"}, {"@type": "ListItem", "position": 2, "name": "Image & PDF", "item": "https://avigyani.com/toolkita/categories/image-pdf.html"}, {"@type": "ListItem", "position": 3, "name": "ID Photo Maker (2x2 / 1x1)", "item": "https://avigyani.com/toolkita/tools/id-photo-maker.html"}]}</script>
+</head>
+<body>
+<header class="site"><div class="hwrap">
+<a class="logo" href="../index.html">Tool<span>Kita</span></a>
+<nav class="main" aria-label="Main"><a href="../categories/payroll-benefits.html">Payroll & Benefits</a><a href="../categories/calculators.html">Calculators</a><a href="../categories/image-pdf.html">Image & PDF</a><a href="../categories/text-more.html">Text & More</a><a href="../tools.html">All Tools</a></nav>
+</div></header>
+<main><p class="crumb"><a href="../index.html">Home</a> › <a href="../categories/image-pdf.html">Image & PDF</a> › ID Photo Maker (2x2 / 1x1)</p><div class="narrow">
+<h1>ID Photo Maker — 2x2, 1x1 &amp; Passport Size</h1>
+<p class="lead">Turn any photo into a print-ready ID picture: 2x2 (600×600 px), 1x1 (300×300 px) or passport size 3.5×4.5 cm (413×531 px) at 300 dpi.</p>
+<p>Schools, employers, PRC, CSC and government forms in the Philippines ask for specific ID picture sizes: <strong>2x2 inches</strong> (5.08×5.08 cm), <strong>1x1 inch</strong> (2.54×2.54 cm), or <strong>passport size 3.5×4.5 cm</strong>. This maker crops your photo to the exact pixel size at 300 dpi, right in your browser — your photo is never uploaded.</p>
+<p>Use a recent, clear photo against a plain light background, face the camera, and keep your head and shoulders inside the frame. You can also download a 4R print sheet with multiple copies to print at any photo shop.</p>
+<div class="tool"><div class="frow">
+<div class="field"><label for="photo">Choose your photo</label><input id="photo" type="file" accept="image/*"></div>
+<div class="field"><label for="size">ID picture size</label><select id="size">
+<option value="600x600">2x2 inch — 600×600 px</option>
+<option value="300x300">1x1 inch — 300×300 px</option>
+<option value="413x531">Passport size 3.5×4.5 cm — 413×531 px</option></select></div>
+<div class="field"><label for="zoom">Zoom</label><input id="zoom" type="range" min="50" max="300" value="100"></div>
+<div class="field"><label for="bg">Background fill (edges)</label><select id="bg">
+<option value="#ffffff">White</option><option value="#1d4ed8">Blue</option><option value="#b91c1c">Red</option></select></div></div>
+<canvas id="cv" class="preview" width="600" height="600" aria-label="ID photo preview. Drag to position your photo."></canvas>
+<p class="note">Drag the photo to position it, or use the zoom slider. Background fill only covers empty edges — shoot against a plain wall for a clean official background.</p>
+<button class="act" type="button" onclick="downloadID()">Download ID picture (JPG)</button>
+<button class="sec" type="button" onclick="downloadSheet()">Download 4R print sheet</button>
+<div class="out" id="out" aria-live="polite"></div></div>
+<div class="source"><strong>Rates &amp; source (2026):</strong> Sizes: 2x2 in = 5.08×5.08 cm (600×600 px at 300 dpi); 1x1 in = 2.54×2.54 cm (300×300 px); Philippine passport size = 3.5×4.5 cm (413×531 px). Confirm the size on your agency form before submitting.</div>
+<h2>How to use this id photo maker (2x2 / 1x1)</h2><ol><li>Choose a clear photo of yourself against a plain background.</li><li>Pick the size your form asks for: 2x2, 1x1 or passport size.</li><li>Drag to center your face, adjust zoom so head and shoulders fill the frame.</li><li>Download the single JPG for online forms, or the 4R sheet for printing.</li></ol>
+<h2>ID picture sizes in the Philippines</h2>
+<table><tr><th>Size</th><th>Centimetres</th><th>Pixels at 300 dpi</th><th>Common use</th></tr>
+<tr><td>2x2</td><td>5.08 × 5.08 cm</td><td>600 × 600</td><td>PRC online photo, school and company IDs, job applications</td></tr>
+<tr><td>1x1</td><td>2.54 × 2.54 cm</td><td>300 × 300</td><td>School IDs, barangay and office forms, some loan forms</td></tr>
+<tr><td>Passport size</td><td>3.5 × 4.5 cm</td><td>413 × 531</td><td>Civil Service exam, Personal Data Sheet (PDS), embassy forms</td></tr></table>
+<p>“Passport size” in Philippine forms is a portrait rectangle, not the square 2x2 — mixing them up is the most common reason photos are returned. Always follow the size written on your specific form.</p>
+<h2>Frequently asked questions</h2><div class="faq"><details><summary>What is the size of a 2x2 picture in cm and pixels?</summary><p>A 2x2 picture is 2×2 inches = 5.08×5.08 cm, which is 600×600 pixels at the standard 300 dpi print resolution.</p></details><details><summary>Is my photo uploaded to a server?</summary><p>No. Cropping and resizing happen entirely in your browser with the Canvas API. Your photo never leaves your device.</p></details><details><summary>Can this change my background to white or blue?</summary><p>The background fill covers empty edges when you zoom out. For an official plain background, take the photo against a plain light wall — that gives the cleanest result and avoids fake-looking cut-outs.</p></details><details><summary>How do I print the 4R sheet?</summary><p>Download the sheet and print it at exactly 4×6 inches (4R) at 300 dpi with “actual size” / 100% scaling, then cut along the copies.</p></details></div>
+<div class="share" aria-label="Share this tool">
+<a href="https://www.facebook.com/sharer/sharer.php?u=" onclick="this.href+=encodeURIComponent(location.href)" target="_blank" rel="noopener">Share on Facebook</a>
+<a href="https://twitter.com/intent/tweet?text=ID%20Photo%20Maker%20%282x2%20/%201x1%29&amp;url=" onclick="this.href+=encodeURIComponent(location.href)" target="_blank" rel="noopener">Share on X</a>
+<button type="button" id="copyLink">Copy link</button></div>
+<h2>Related tools</h2><div class="grid"><a class="card" href="image-compressor.html"><span class="tag">Image & PDF</span><h3>Image Compressor</h3><p>Compress JPG, PNG and WebP images in your browser to meet upload size limits for government and school portals. No upload, no watermark.</p></a><a class="card" href="image-resizer.html"><span class="tag">Image & PDF</span><h3>Image Resizer</h3><p>Resize an image to exact pixel dimensions for ID photos, profile pictures and form uploads. Keep aspect ratio or stretch. Free, in your browser.</p></a><a class="card" href="image-to-pdf.html"><span class="tag">Image & PDF</span><h3>Image to PDF</h3><p>Convert JPG and PNG images into one PDF, one image per A4 or Letter page. Files are processed in your browser and never uploaded.</p></a><a class="card" href="pdf-merge.html"><span class="tag">Image & PDF</span><h3>PDF Merge</h3><p>Merge multiple PDF files into one PDF in your browser. No upload, no watermark, no page limit — ideal for application requirements.</p></a></div>
+</div><script>
+var img=null,offX=0,offY=0,drag=null;
+var cv=document.getElementById('cv'),ctx=cv.getContext('2d');
+function dims(){var p=document.getElementById('size').value.split('x');return{w:+p[0],h:+p[1]};}
+function draw(){var d=dims();cv.width=d.w;cv.height=d.h;
+ ctx.fillStyle=document.getElementById('bg').value;ctx.fillRect(0,0,d.w,d.h);
+ if(!img){ctx.fillStyle='#4b5563';ctx.font='600 22px system-ui';ctx.textAlign='center';
+   ctx.fillText('Choose a photo to start',d.w/2,d.h/2);return;}
+ var z=document.getElementById('zoom').value/100;
+ var scale=Math.max(d.w/img.width,d.h/img.height)*z;
+ var w=img.width*scale,h=img.height*scale;
+ ctx.drawImage(img,(d.w-w)/2+offX,(d.h-h)/2+offY,w,h);}
+document.getElementById('photo').addEventListener('change',function(e){
+ var f=e.target.files[0];if(!f)return;var url=URL.createObjectURL(f);var i=new Image();
+ i.onload=function(){img=i;offX=0;offY=0;draw();
+   setOut('out','<p>Photo loaded: '+i.width+'\u00D7'+i.height+' px. Position your face, then download.</p>');};
+ i.src=url;});
+['size','zoom','bg'].forEach(function(id){document.getElementById(id).addEventListener('input',draw);});
+cv.addEventListener('pointerdown',function(e){drag={x:e.clientX,y:e.clientY,ox:offX,oy:offY};cv.setPointerCapture(e.pointerId);});
+cv.addEventListener('pointermove',function(e){if(!drag)return;var r=cv.getBoundingClientRect();
+ offX=drag.ox+(e.clientX-drag.x)*cv.width/r.width;offY=drag.oy+(e.clientY-drag.y)*cv.height/r.height;draw();});
+cv.addEventListener('pointerup',function(){drag=null;});
+function save(canvas,name){canvas.toBlob(function(b){var a=document.createElement('a');
+ a.href=URL.createObjectURL(b);a.download=name;a.click();setTimeout(function(){URL.revokeObjectURL(a.href);},4000);},'image/jpeg',0.95);}
+function downloadID(){if(!img){setOut('out','<p>Please choose a photo first.</p>');return;}
+ draw();save(cv,'id-picture-'+document.getElementById('size').value+'.jpg');}
+function downloadSheet(){if(!img){setOut('out','<p>Please choose a photo first.</p>');return;}
+ draw();var d=dims(),sheet=document.createElement('canvas');sheet.width=1200;sheet.height=1800;
+ var c=sheet.getContext('2d');c.fillStyle='#fff';c.fillRect(0,0,1200,1800);
+ var cols=Math.floor(1200/d.w),rowsN=Math.floor(1800/d.h),gapX=(1200-cols*d.w)/(cols+1),gapY=(1800-rowsN*d.h)/(rowsN+1);
+ for(var r=0;r<rowsN;r++)for(var col=0;col<cols;col++)
+   c.drawImage(cv,gapX+col*(d.w+gapX),gapY+r*(d.h+gapY));
+ save(sheet,'id-picture-4r-sheet.jpg');
+ setOut('out','<p>4R sheet saved with '+(cols*rowsN)+' copies. Print at 4\u00D76 inches, 300 dpi, no scaling.</p>');}
+draw();</script></main>
+<footer class="site"><div class="fwrap">
+<div><h3>ToolKita</h3><p>Free calculators and tools for Filipino workers, students and families. No login, no sign-up — everything runs in your browser.</p></div>
+<div><h3>Popular tools</h3><a href="../tools/sss-contribution-calculator.html">SSS Contribution Calculator</a><a href="../tools/philhealth-contribution-calculator.html">PhilHealth Contribution Calculator</a><a href="../tools/pag-ibig-contribution-calculator.html">Pag-IBIG Contribution Calculator</a><a href="../tools/13th-month-pay-calculator.html">13th Month Pay Calculator</a><a href="../tools/final-pay-calculator.html">Final Pay Calculator</a><a href="../tools/income-tax-calculator.html">Income Tax Calculator</a><a href="../tools/id-photo-maker.html">ID Photo Maker (2x2 / 1x1)</a><a href="../tools/gpa-calculator.html">GPA / GWA Calculator</a></div>
+<div><h3>Categories</h3><a href="../categories/payroll-benefits.html">Payroll & Benefits</a><a href="../categories/calculators.html">Calculators</a><a href="../categories/image-pdf.html">Image & PDF</a><a href="../categories/text-more.html">Text & More</a></div>
+<div><h3>Site</h3><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../faq.html">FAQ</a><a href="../privacy.html">Privacy Policy</a><a href="../terms.html">Terms &amp; Refund Policy</a></div>
+</div><p class="copy">© <span id="yr">2026</span> ToolKita. Estimates only — always confirm official amounts with SSS, PhilHealth, Pag-IBIG, BIR or DOLE.</p></footer>
+<script src="../assets/app.js" defer></script>
+</body></html>

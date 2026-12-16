@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en-PH">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SSS Contribution Calculator 2026 – Employee &amp; Employer Share | ToolKita</title>
+<meta name="description" content="Compute your 2026 SSS contribution: monthly salary credit, employee share (5%), employer share (10%) plus EC. Free, no login.">
+<link rel="canonical" href="https://avigyani.com/toolkita/tools/sss-contribution-calculator.html">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="SSS Contribution Calculator 2026 – Employee &amp; Employer Share | ToolKita">
+<meta property="og:description" content="Compute your 2026 SSS contribution: monthly salary credit, employee share (5%), employer share (10%) plus EC. Free, no login.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://avigyani.com/toolkita/tools/sss-contribution-calculator.html">
+<meta property="og:site_name" content="ToolKita">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="stylesheet" href="../assets/style.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2089759388986732" crossorigin="anonymous"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "SSS Contribution Calculator", "url": "https://avigyani.com/toolkita/tools/sss-contribution-calculator.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "PHP"}, "description": "Compute your 2026 SSS contribution: monthly salary credit, employee share (5%), employer share (10%) plus EC. Free, no login."}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the SSS contribution rate for 2026?", "acceptedAnswer": {"@type": "Answer", "text": "15% of the monthly salary credit: 5% paid by the employee and 10% by the employer, effective January 1, 2025 under Republic Act No. 11199. The same schedule applies in 2026."}}, {"@type": "Question", "name": "What is the maximum SSS contribution?", "acceptedAnswer": {"@type": "Answer", "text": "The MSC is capped at ₱35,000, so the employee share stops at ₱1,750 a month and the employer share at ₱3,500 plus ₱30 EC, no matter how high the salary is."}}, {"@type": "Question", "name": "What is the EC contribution?", "acceptedAnswer": {"@type": "Answer", "text": "The Employees' Compensation contribution is paid by the employer only: ₱10 if the MSC is ₱14,500 or below, and ₱30 if the MSC is ₱15,000 or above. Self-employed members pay their own EC."}}, {"@type": "Question", "name": "Why is part of my contribution called MySSS Pension Booster?", "acceptedAnswer": {"@type": "Answer", "text": "Contributions on the portion of the MSC above ₱20,000 (up to ₱35,000) are credited to your individual Mandatory Provident Fund account, called MySSS Pension Booster, on top of the regular SSS benefits."}}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://avigyani.com/toolkita/"}, {"@type": "ListItem", "position": 2, "name": "Payroll & Benefits", "item": "https://avigyani.com/toolkita/categories/payroll-benefits.html"}, {"@type": "ListItem", "position": 3, "name": "SSS Contribution Calculator", "item": "https://avigyani.com/toolkita/tools/sss-contribution-calculator.html"}]}</script>
+</head>
+<body>
+<header class="site"><div class="hwrap">
+<a class="logo" href="../index.html">Tool<span>Kita</span></a>
+<nav class="main" aria-label="Main"><a href="../categories/payroll-benefits.html">Payroll & Benefits</a><a href="../categories/calculators.html">Calculators</a><a href="../categories/image-pdf.html">Image & PDF</a><a href="../categories/text-more.html">Text & More</a><a href="../tools.html">All Tools</a></nav>
+</div></header>
+<main><p class="crumb"><a href="../index.html">Home</a> › <a href="../categories/payroll-benefits.html">Payroll & Benefits</a> › SSS Contribution Calculator</p><div class="narrow">
+<h1>SSS Contribution Calculator (2026)</h1>
+<p class="lead">Enter your monthly compensation and see your monthly salary credit (MSC), your 5% share, your employer's 10% share and the EC contribution.</p>
+<p>The Social Security System does not simply take a percentage of your exact salary. Your pay first falls into a <strong>monthly salary credit (MSC)</strong> bracket in ₱500 steps, and the contribution is <strong>15% of that MSC</strong> — 5% from you and 10% from your employer — plus the employer's Employees' Compensation (EC) contribution of ₱10 or ₱30.</p>
+<p>For example, a ₱25,000 monthly salary has an MSC of ₱25,000, so you pay ₱1,250 and your employer pays ₱2,500 plus ₱30 EC. The part of the MSC above ₱20,000 goes to your MySSS Pension Booster (Mandatory Provident Fund) account.</p>
+<div class="tool"><div class="frow">
+<div class="field"><label for="salary">Monthly compensation (₱)</label><input id="salary" type="number" min="0" step="any" value="25000" inputmode="decimal"></div>
+<div class="field"><label for="mtype">Member type</label><select id="mtype">
+<option value="employee">Employed (private sector)</option>
+<option value="self">Self-employed</option>
+<option value="voluntary">Voluntary member</option>
+<option value="ofw">Land-based OFW</option></select></div></div>
+<button class="act" type="button" onclick="calcSSS()">Compute SSS contribution</button>
+<div class="out" id="out" aria-live="polite"></div></div>
+<div class="source"><strong>Rates &amp; source (2026):</strong> SSS schedule effective January 1, 2025 (15% of MSC; employer 10%, employee 5%; MSC ₱5,000–₱35,000), still in force in 2026. Official page: <a href="https://www.sss.gov.ph/pay-contribution" rel="noopener">sss.gov.ph/pay-contribution</a>.</div>
+<h2>How to use this sss contribution calculator</h2><ol><li>Type your total monthly compensation (basic pay plus allowances that SSS counts).</li><li>Choose your member type — employed, self-employed, voluntary or OFW.</li><li>Read your MSC, your share and your employer's share. Compare the employee share with the SSS deduction on your payslip.</li></ol>
+<h2>SSS contribution table (examples, 2026)</h2>
+<table><tr><th>Monthly pay</th><th class="num">MSC</th><th class="num">Employee 5%</th><th class="num">Employer 10% + EC</th><th class="num">Total</th></tr>
+<tr><td>Below ₱5,250</td><td class="num">₱5,000</td><td class="num">₱250.00</td><td class="num">₱510.00</td><td class="num">₱760.00</td></tr>
+<tr><td>₱10,000</td><td class="num">₱10,000</td><td class="num">₱500.00</td><td class="num">₱1,010.00</td><td class="num">₱1,510.00</td></tr>
+<tr><td>₱20,000</td><td class="num">₱20,000</td><td class="num">₱1,000.00</td><td class="num">₱2,030.00</td><td class="num">₱3,030.00</td></tr>
+<tr><td>₱25,000</td><td class="num">₱25,000</td><td class="num">₱1,250.00</td><td class="num">₱2,530.00</td><td class="num">₱3,780.00</td></tr>
+<tr><td>₱34,750 and above</td><td class="num">₱35,000</td><td class="num">₱1,750.00</td><td class="num">₱3,530.00</td><td class="num">₱5,280.00</td></tr></table>
+<p>Two salaries inside the same ₱500 bracket pay the same contribution — that is why a small raise sometimes does not change your SSS deduction, and why the deduction jumps by ₱25 (your share) when you cross into the next bracket.</p>
+<h2>Frequently asked questions</h2><div class="faq"><details><summary>What is the SSS contribution rate for 2026?</summary><p>15% of the monthly salary credit: 5% paid by the employee and 10% by the employer, effective January 1, 2025 under Republic Act No. 11199. The same schedule applies in 2026.</p></details><details><summary>What is the maximum SSS contribution?</summary><p>The MSC is capped at ₱35,000, so the employee share stops at ₱1,750 a month and the employer share at ₱3,500 plus ₱30 EC, no matter how high the salary is.</p></details><details><summary>What is the EC contribution?</summary><p>The Employees' Compensation contribution is paid by the employer only: ₱10 if the MSC is ₱14,500 or below, and ₱30 if the MSC is ₱15,000 or above. Self-employed members pay their own EC.</p></details><details><summary>Why is part of my contribution called MySSS Pension Booster?</summary><p>Contributions on the portion of the MSC above ₱20,000 (up to ₱35,000) are credited to your individual Mandatory Provident Fund account, called MySSS Pension Booster, on top of the regular SSS benefits.</p></details></div>
+<div class="share" aria-label="Share this tool">
+<a href="https://www.facebook.com/sharer/sharer.php?u=" onclick="this.href+=encodeURIComponent(location.href)" target="_blank" rel="noopener">Share on Facebook</a>
+<a href="https://twitter.com/intent/tweet?text=SSS%20Contribution%20Calculator&amp;url=" onclick="this.href+=encodeURIComponent(location.href)" target="_blank" rel="noopener">Share on X</a>
+<button type="button" id="copyLink">Copy link</button></div>
+<h2>Related tools</h2><div class="grid"><a class="card" href="philhealth-contribution-calculator.html"><span class="tag">Payroll & Benefits</span><h3>PhilHealth Contribution Calculator</h3><p>Compute your 2026 PhilHealth premium: 5% of monthly basic salary, ₱10,000 floor and ₱100,000 ceiling, split equally with your employer.</p></a><a class="card" href="pag-ibig-contribution-calculator.html"><span class="tag">Payroll & Benefits</span><h3>Pag-IBIG Contribution Calculator</h3><p>Compute your Pag-IBIG (HDMF) contribution: 2% of monthly compensation up to the ₱10,000 maximum fund salary — ₱200 from you, ₱200 from your employer.</p></a><a class="card" href="13th-month-pay-calculator.html"><span class="tag">Payroll & Benefits</span><h3>13th Month Pay Calculator</h3><p>Compute your 13th month pay using the DOLE formula: total basic salary earned in the year divided by 12. For full-year, new-hire and resigned employees.</p></a><a class="card" href="final-pay-calculator.html"><span class="tag">Payroll & Benefits</span><h3>Final Pay Calculator</h3><p>Estimate your final pay (last pay): unpaid salary, pro-rated 13th month pay and unused leave conversion. DOLE requires release within 30 days.</p></a></div>
+</div><script>
+function sssMSC(salary,minMSC){var m=Math.round(salary/500)*500;return Math.min(35000,Math.max(minMSC,m));}
+function calcSSS(){var s=num('salary'),t=document.getElementById('mtype').value;
+ var minMSC=(t==='ofw')?8000:5000, msc=sssMSC(s,minMSC);
+ var ee=msc*0.05, er=msc*0.10, ec=(msc>=15000)?30:10, mpf=Math.max(0,msc-20000);
+ var p=[['Monthly salary credit (MSC)',peso(msc)]];
+ if(t==='employee'){p.push(['Your share (5% of MSC)',peso(ee)],['Employer share (10% of MSC)',peso(er)],
+   ['Employer EC contribution',peso(ec)],['Total remitted to SSS',peso(ee+er+ec)]);}
+ else if(t==='self'){p.push(['You pay (15% of MSC)',peso(ee+er)],['EC contribution',peso(ec)],['Total you remit',peso(ee+er+ec)]);}
+ else{p.push(['You pay (15% of MSC)',peso(ee+er)],['Total you remit',peso(ee+er)]);}
+ if(mpf>0)p.push(['Of which MySSS Pension Booster (MSC above \u20B120,000)',peso(mpf*0.15)]);
+ setOut('out','<p class="big">'+peso(t==='employee'?ee:ee+er+(t==='self'?ec:0))+' <span style="font-size:16px;font-weight:600">your monthly SSS payment</span></p>'+rows(p)+
+ '<p class="note">MSC brackets run in \u20B1500 steps: pay below \u20B15,250 uses the \u20B15,000 MSC, and pay of \u20B134,750 or more uses the maximum \u20B135,000 MSC.</p>');}
+calcSSS();</script></main>
+<footer class="site"><div class="fwrap">
+<div><h3>ToolKita</h3><p>Free calculators and tools for Filipino workers, students and families. No login, no sign-up — everything runs in your browser.</p></div>
+<div><h3>Popular tools</h3><a href="../tools/sss-contribution-calculator.html">SSS Contribution Calculator</a><a href="../tools/philhealth-contribution-calculator.html">PhilHealth Contribution Calculator</a><a href="../tools/pag-ibig-contribution-calculator.html">Pag-IBIG Contribution Calculator</a><a href="../tools/13th-month-pay-calculator.html">13th Month Pay Calculator</a><a href="../tools/final-pay-calculator.html">Final Pay Calculator</a><a href="../tools/income-tax-calculator.html">Income Tax Calculator</a><a href="../tools/id-photo-maker.html">ID Photo Maker (2x2 / 1x1)</a><a href="../tools/gpa-calculator.html">GPA / GWA Calculator</a></div>
+<div><h3>Categories</h3><a href="../categories/payroll-benefits.html">Payroll & Benefits</a><a href="../categories/calculators.html">Calculators</a><a href="../categories/image-pdf.html">Image & PDF</a><a href="../categories/text-more.html">Text & More</a></div>
+<div><h3>Site</h3><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../faq.html">FAQ</a><a href="../privacy.html">Privacy Policy</a><a href="../terms.html">Terms &amp; Refund Policy</a></div>
+</div><p class="copy">© <span id="yr">2026</span> ToolKita. Estimates only — always confirm official amounts with SSS, PhilHealth, Pag-IBIG, BIR or DOLE.</p></footer>
+<script src="../assets/app.js" defer></script>
+</body></html>

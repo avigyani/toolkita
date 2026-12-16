@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en-PH">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Image Compressor – Reduce Photo File Size Online | ToolKita</title>
+<meta name="description" content="Compress JPG, PNG and WebP images in your browser to meet upload size limits for government and school portals. No upload, no watermark.">
+<link rel="canonical" href="https://avigyani.com/toolkita/tools/image-compressor.html">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="Image Compressor – Reduce Photo File Size Online | ToolKita">
+<meta property="og:description" content="Compress JPG, PNG and WebP images in your browser to meet upload size limits for government and school portals. No upload, no watermark.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://avigyani.com/toolkita/tools/image-compressor.html">
+<meta property="og:site_name" content="ToolKita">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="stylesheet" href="../assets/style.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2089759388986732" crossorigin="anonymous"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Image Compressor", "url": "https://avigyani.com/toolkita/tools/image-compressor.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "PHP"}, "description": "Compress JPG, PNG and WebP images in your browser to meet upload size limits for government and school portals. No upload, no watermark."}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is my image uploaded?", "acceptedAnswer": {"@type": "Answer", "text": "No. Compression happens on your device using the browser's Canvas API."}}, {"@type": "Question", "name": "How much quality should I use?", "acceptedAnswer": {"@type": "Answer", "text": "75–85% JPG is visually almost identical for photos. Below 60% you may see blocky artifacts, especially on faces and text."}}, {"@type": "Question", "name": "Why did my PNG get bigger?", "acceptedAnswer": {"@type": "Answer", "text": "PNG is lossless and poor for photos. Choose JPG output for photos to get a much smaller file."}}, {"@type": "Question", "name": "Can I compress several images at once?", "acceptedAnswer": {"@type": "Answer", "text": "One at a time here, so you can check each result against your size limit."}}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://avigyani.com/toolkita/"}, {"@type": "ListItem", "position": 2, "name": "Image & PDF", "item": "https://avigyani.com/toolkita/categories/image-pdf.html"}, {"@type": "ListItem", "position": 3, "name": "Image Compressor", "item": "https://avigyani.com/toolkita/tools/image-compressor.html"}]}</script>
+</head>
+<body>
+<header class="site"><div class="hwrap">
+<a class="logo" href="../index.html">Tool<span>Kita</span></a>
+<nav class="main" aria-label="Main"><a href="../categories/payroll-benefits.html">Payroll & Benefits</a><a href="../categories/calculators.html">Calculators</a><a href="../categories/image-pdf.html">Image & PDF</a><a href="../categories/text-more.html">Text & More</a><a href="../tools.html">All Tools</a></nav>
+</div></header>
+<main><p class="crumb"><a href="../index.html">Home</a> › <a href="../categories/image-pdf.html">Image & PDF</a> › Image Compressor</p><div class="narrow">
+<h1>Image Compressor</h1>
+<p class="lead">Shrink a photo's file size for portals with upload limits — without uploading it anywhere.</p>
+<p>Government, school and job portals often reject photos over 2 MB or even 500 KB. This compressor re-encodes your image in the browser at the quality and maximum width you choose, and shows the before/after file size so you can hit the limit in one try.</p>
+<div class="tool"><div class="frow">
+<div class="field"><label for="file">Choose image</label><input id="file" type="file" accept="image/*"></div>
+<div class="field"><label for="q">Quality (<span id="qv">80</span>%)</label><input id="q" type="range" min="10" max="100" value="80"></div>
+<div class="field"><label for="mw">Maximum width (px, 0 = original)</label><input id="mw" type="number" min="0" step="1" value="1600" inputmode="numeric"></div>
+<div class="field"><label for="fmt">Output format</label><select id="fmt">
+<option value="image/jpeg">JPG (smallest for photos)</option><option value="image/webp">WebP</option>
+<option value="image/png">PNG (lossless, larger)</option></select></div></div>
+<button class="act" type="button" onclick="compress()">Compress image</button>
+<div class="out" id="out" aria-live="polite"></div></div>
+
+<h2>How to use this image compressor</h2><ol><li>Choose the photo that is too large.</li><li>Set quality around 75–85% and a maximum width (1600 px is plenty for forms).</li><li>Compress, check the new size, and download.</li></ol>
+<h2>Tips for hitting an upload limit</h2>
+<p>For a 2 MB limit, quality 80 with max width 1600 px works for almost any phone photo. For a strict 500 KB limit, try quality 70 and width 1200 px. JPG is best for photos; keep PNG only for screenshots, logos and images with text or transparency. Need exact dimensions instead? Use the <a href="image-resizer.html">image resizer</a> or the <a href="id-photo-maker.html">ID photo maker</a>.</p>
+<h2>Frequently asked questions</h2><div class="faq"><details><summary>Is my image uploaded?</summary><p>No. Compression happens on your device using the browser's Canvas API.</p></details><details><summary>How much quality should I use?</summary><p>75–85% JPG is visually almost identical for photos. Below 60% you may see blocky artifacts, especially on faces and text.</p></details><details><summary>Why did my PNG get bigger?</summary><p>PNG is lossless and poor for photos. Choose JPG output for photos to get a much smaller file.</p></details><details><summary>Can I compress several images at once?</summary><p>One at a time here, so you can check each result against your size limit.</p></details></div>
+<div class="share" aria-label="Share this tool">
+<a href="https://www.facebook.com/sharer/sharer.php?u=" onclick="this.href+=encodeURIComponent(location.href)" target="_blank" rel="noopener">Share on Facebook</a>
+<a href="https://twitter.com/intent/tweet?text=Image%20Compressor&amp;url=" onclick="this.href+=encodeURIComponent(location.href)" target="_blank" rel="noopener">Share on X</a>
+<button type="button" id="copyLink">Copy link</button></div>
+<h2>Related tools</h2><div class="grid"><a class="card" href="id-photo-maker.html"><span class="tag">Image & PDF</span><h3>ID Photo Maker (2x2 / 1x1)</h3><p>Make a 2x2, 1x1 or passport-size (3.5x4.5 cm) ID picture from your photo at 300 dpi. Crop, zoom, download JPG or a 4R print sheet. No upload.</p></a><a class="card" href="image-resizer.html"><span class="tag">Image & PDF</span><h3>Image Resizer</h3><p>Resize an image to exact pixel dimensions for ID photos, profile pictures and form uploads. Keep aspect ratio or stretch. Free, in your browser.</p></a><a class="card" href="image-to-pdf.html"><span class="tag">Image & PDF</span><h3>Image to PDF</h3><p>Convert JPG and PNG images into one PDF, one image per A4 or Letter page. Files are processed in your browser and never uploaded.</p></a><a class="card" href="pdf-merge.html"><span class="tag">Image & PDF</span><h3>PDF Merge</h3><p>Merge multiple PDF files into one PDF in your browser. No upload, no watermark, no page limit — ideal for application requirements.</p></a></div>
+</div><script>
+document.getElementById('q').addEventListener('input',function(){document.getElementById('qv').textContent=this.value;});
+function kb(b){return b>=1048576?(b/1048576).toFixed(2)+' MB':Math.round(b/1024)+' KB';}
+function compress(){var f=document.getElementById('file').files[0];
+ if(!f){setOut('out','<p>Please choose an image first.</p>');return;}
+ var url=URL.createObjectURL(f),img=new Image();
+ img.onload=function(){var mw=num('mw'),scale=(mw&&img.width>mw)?mw/img.width:1;
+  var c=document.createElement('canvas');c.width=Math.round(img.width*scale);c.height=Math.round(img.height*scale);
+  var x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);x.drawImage(img,0,0,c.width,c.height);
+  var fmt=document.getElementById('fmt').value;
+  c.toBlob(function(b){var ext=fmt.split('/')[1].replace('jpeg','jpg');
+   var a=document.createElement('a');a.href=URL.createObjectURL(b);
+   a.download=f.name.replace(/\.[^.]+$/,'')+'-compressed.'+ext;
+   setOut('out',rows([['Original',kb(f.size)+' ('+img.width+'\u00D7'+img.height+' px)'],
+    ['Compressed',kb(b.size)+' ('+c.width+'\u00D7'+c.height+' px)'],
+    ['Saved',Math.max(0,Math.round((1-b.size/f.size)*100))+'%']])+
+    '<p><a href="'+a.href+'" download="'+a.download+'"><strong>Download compressed image</strong></a></p>');
+  },fmt,num('q')/100);};
+ img.src=url;}</script></main>
+<footer class="site"><div class="fwrap">
+<div><h3>ToolKita</h3><p>Free calculators and tools for Filipino workers, students and families. No login, no sign-up — everything runs in your browser.</p></div>
+<div><h3>Popular tools</h3><a href="../tools/sss-contribution-calculator.html">SSS Contribution Calculator</a><a href="../tools/philhealth-contribution-calculator.html">PhilHealth Contribution Calculator</a><a href="../tools/pag-ibig-contribution-calculator.html">Pag-IBIG Contribution Calculator</a><a href="../tools/13th-month-pay-calculator.html">13th Month Pay Calculator</a><a href="../tools/final-pay-calculator.html">Final Pay Calculator</a><a href="../tools/income-tax-calculator.html">Income Tax Calculator</a><a href="../tools/id-photo-maker.html">ID Photo Maker (2x2 / 1x1)</a><a href="../tools/gpa-calculator.html">GPA / GWA Calculator</a></div>
+<div><h3>Categories</h3><a href="../categories/payroll-benefits.html">Payroll & Benefits</a><a href="../categories/calculators.html">Calculators</a><a href="../categories/image-pdf.html">Image & PDF</a><a href="../categories/text-more.html">Text & More</a></div>
+<div><h3>Site</h3><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../faq.html">FAQ</a><a href="../privacy.html">Privacy Policy</a><a href="../terms.html">Terms &amp; Refund Policy</a></div>
+</div><p class="copy">© <span id="yr">2026</span> ToolKita. Estimates only — always confirm official amounts with SSS, PhilHealth, Pag-IBIG, BIR or DOLE.</p></footer>
+<script src="../assets/app.js" defer></script>
+</body></html>

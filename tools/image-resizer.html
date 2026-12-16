@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en-PH">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Image Resizer – Resize Photo to Exact Pixels | ToolKita</title>
+<meta name="description" content="Resize an image to exact pixel dimensions for ID photos, profile pictures and form uploads. Keep aspect ratio or stretch. Free, in your browser.">
+<link rel="canonical" href="https://avigyani.com/toolkita/tools/image-resizer.html">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="Image Resizer – Resize Photo to Exact Pixels | ToolKita">
+<meta property="og:description" content="Resize an image to exact pixel dimensions for ID photos, profile pictures and form uploads. Keep aspect ratio or stretch. Free, in your browser.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://avigyani.com/toolkita/tools/image-resizer.html">
+<meta property="og:site_name" content="ToolKita">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="stylesheet" href="../assets/style.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2089759388986732" crossorigin="anonymous"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Image Resizer", "url": "https://avigyani.com/toolkita/tools/image-resizer.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "PHP"}, "description": "Resize an image to exact pixel dimensions for ID photos, profile pictures and form uploads. Keep aspect ratio or stretch. Free, in your browser."}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Will resizing make my image blurry?", "acceptedAnswer": {"@type": "Answer", "text": "Shrinking keeps quality well. Enlarging beyond the original size will look soft — start from the largest original you have."}}, {"@type": "Question", "name": "Fit, crop or stretch — which should I use?", "acceptedAnswer": {"@type": "Answer", "text": "Crop to fill for ID and profile photos (no white bars), fit when the whole image must stay visible, stretch only when distortion does not matter."}}, {"@type": "Question", "name": "What format is the download?", "acceptedAnswer": {"@type": "Answer", "text": "JPG at high quality, which suits photos and most form uploads."}}, {"@type": "Question", "name": "Is the image uploaded?", "acceptedAnswer": {"@type": "Answer", "text": "No, resizing is done locally in your browser."}}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://avigyani.com/toolkita/"}, {"@type": "ListItem", "position": 2, "name": "Image & PDF", "item": "https://avigyani.com/toolkita/categories/image-pdf.html"}, {"@type": "ListItem", "position": 3, "name": "Image Resizer", "item": "https://avigyani.com/toolkita/tools/image-resizer.html"}]}</script>
+</head>
+<body>
+<header class="site"><div class="hwrap">
+<a class="logo" href="../index.html">Tool<span>Kita</span></a>
+<nav class="main" aria-label="Main"><a href="../categories/payroll-benefits.html">Payroll & Benefits</a><a href="../categories/calculators.html">Calculators</a><a href="../categories/image-pdf.html">Image & PDF</a><a href="../categories/text-more.html">Text & More</a><a href="../tools.html">All Tools</a></nav>
+</div></header>
+<main><p class="crumb"><a href="../index.html">Home</a> › <a href="../categories/image-pdf.html">Image & PDF</a> › Image Resizer</p><div class="narrow">
+<h1>Image Resizer</h1>
+<p class="lead">Set exact width and height in pixels — for profile pictures, thumbnails and form requirements.</p>
+<p>Forms and websites ask for exact pixel sizes: 600×600 for a 2x2 ID picture, 1080×1080 for a square post, 1200×630 for a link preview. This resizer scales your image to the dimensions you type, keeping the aspect ratio if you want, and downloads the result immediately.</p>
+<div class="tool"><div class="frow">
+<div class="field"><label for="file">Choose image</label><input id="file" type="file" accept="image/*"></div>
+<div class="field"><label for="w">Width (px)</label><input id="w" type="number" min="1" step="1" value="600" inputmode="numeric"></div>
+<div class="field"><label for="h">Height (px)</label><input id="h" type="number" min="1" step="1" value="600" inputmode="numeric"></div>
+<div class="field"><label for="keep">Aspect ratio</label><select id="keep">
+<option value="fit">Keep ratio (fit inside, white edges)</option>
+<option value="crop">Keep ratio (crop to fill)</option>
+<option value="stretch">Stretch to exact size</option></select></div></div>
+<button class="act" type="button" onclick="resize()">Resize image</button>
+<div class="out" id="out" aria-live="polite"></div></div>
+
+<h2>How to use this image resizer</h2><ol><li>Choose your image.</li><li>Type the required width and height in pixels.</li><li>Pick fit, crop or stretch, then resize and download.</li></ol>
+<h2>Common sizes</h2>
+<table><tr><th>Use</th><th>Pixels</th></tr>
+<tr><td>2x2 ID picture (300 dpi)</td><td>600 × 600</td></tr>
+<tr><td>1x1 ID picture (300 dpi)</td><td>300 × 300</td></tr>
+<tr><td>Passport size 3.5×4.5 cm</td><td>413 × 531</td></tr>
+<tr><td>Square social post</td><td>1080 × 1080</td></tr>
+<tr><td>Link preview image</td><td>1200 × 630</td></tr></table>
+<p>For ID pictures, the <a href="id-photo-maker.html">ID photo maker</a> is better — it lets you position your face inside the frame before cropping.</p>
+<h2>Frequently asked questions</h2><div class="faq"><details><summary>Will resizing make my image blurry?</summary><p>Shrinking keeps quality well. Enlarging beyond the original size will look soft — start from the largest original you have.</p></details><details><summary>Fit, crop or stretch — which should I use?</summary><p>Crop to fill for ID and profile photos (no white bars), fit when the whole image must stay visible, stretch only when distortion does not matter.</p></details><details><summary>What format is the download?</summary><p>JPG at high quality, which suits photos and most form uploads.</p></details><details><summary>Is the image uploaded?</summary><p>No, resizing is done locally in your browser.</p></details></div>
+<div class="share" aria-label="Share this tool">
+<a href="https://www.facebook.com/sharer/sharer.php?u=" onclick="this.href+=encodeURIComponent(location.href)" target="_blank" rel="noopener">Share on Facebook</a>
+<a href="https://twitter.com/intent/tweet?text=Image%20Resizer&amp;url=" onclick="this.href+=encodeURIComponent(location.href)" target="_blank" rel="noopener">Share on X</a>
+<button type="button" id="copyLink">Copy link</button></div>
+<h2>Related tools</h2><div class="grid"><a class="card" href="id-photo-maker.html"><span class="tag">Image & PDF</span><h3>ID Photo Maker (2x2 / 1x1)</h3><p>Make a 2x2, 1x1 or passport-size (3.5x4.5 cm) ID picture from your photo at 300 dpi. Crop, zoom, download JPG or a 4R print sheet. No upload.</p></a><a class="card" href="image-compressor.html"><span class="tag">Image & PDF</span><h3>Image Compressor</h3><p>Compress JPG, PNG and WebP images in your browser to meet upload size limits for government and school portals. No upload, no watermark.</p></a><a class="card" href="image-to-pdf.html"><span class="tag">Image & PDF</span><h3>Image to PDF</h3><p>Convert JPG and PNG images into one PDF, one image per A4 or Letter page. Files are processed in your browser and never uploaded.</p></a><a class="card" href="pdf-merge.html"><span class="tag">Image & PDF</span><h3>PDF Merge</h3><p>Merge multiple PDF files into one PDF in your browser. No upload, no watermark, no page limit — ideal for application requirements.</p></a></div>
+</div><script>
+function resize(){var f=document.getElementById('file').files[0];
+ if(!f){setOut('out','<p>Please choose an image first.</p>');return;}
+ var W=Math.max(1,num('w')),H=Math.max(1,num('h')),mode=document.getElementById('keep').value;
+ var url=URL.createObjectURL(f),img=new Image();
+ img.onload=function(){var c=document.createElement('canvas');c.width=W;c.height=H;
+  var x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,W,H);
+  if(mode==='stretch'){x.drawImage(img,0,0,W,H);}
+  else{var s=mode==='crop'?Math.max(W/img.width,H/img.height):Math.min(W/img.width,H/img.height);
+   var w=img.width*s,h=img.height*s;x.drawImage(img,(W-w)/2,(H-h)/2,w,h);}
+  c.toBlob(function(b){var a=document.createElement('a');a.href=URL.createObjectURL(b);
+   a.download=f.name.replace(/\.[^.]+$/,'')+'-'+W+'x'+H+'.jpg';
+   setOut('out','<p>Resized from '+img.width+'\u00D7'+img.height+' to <strong>'+W+'\u00D7'+H+' px</strong> ('+Math.round(b.size/1024)+' KB).</p>'+
+   '<p><a href="'+a.href+'" download="'+a.download+'"><strong>Download resized image</strong></a></p>');
+  },'image/jpeg',0.92);};
+ img.src=url;}</script></main>
+<footer class="site"><div class="fwrap">
+<div><h3>ToolKita</h3><p>Free calculators and tools for Filipino workers, students and families. No login, no sign-up — everything runs in your browser.</p></div>
+<div><h3>Popular tools</h3><a href="../tools/sss-contribution-calculator.html">SSS Contribution Calculator</a><a href="../tools/philhealth-contribution-calculator.html">PhilHealth Contribution Calculator</a><a href="../tools/pag-ibig-contribution-calculator.html">Pag-IBIG Contribution Calculator</a><a href="../tools/13th-month-pay-calculator.html">13th Month Pay Calculator</a><a href="../tools/final-pay-calculator.html">Final Pay Calculator</a><a href="../tools/income-tax-calculator.html">Income Tax Calculator</a><a href="../tools/id-photo-maker.html">ID Photo Maker (2x2 / 1x1)</a><a href="../tools/gpa-calculator.html">GPA / GWA Calculator</a></div>
+<div><h3>Categories</h3><a href="../categories/payroll-benefits.html">Payroll & Benefits</a><a href="../categories/calculators.html">Calculators</a><a href="../categories/image-pdf.html">Image & PDF</a><a href="../categories/text-more.html">Text & More</a></div>
+<div><h3>Site</h3><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../faq.html">FAQ</a><a href="../privacy.html">Privacy Policy</a><a href="../terms.html">Terms &amp; Refund Policy</a></div>
+</div><p class="copy">© <span id="yr">2026</span> ToolKita. Estimates only — always confirm official amounts with SSS, PhilHealth, Pag-IBIG, BIR or DOLE.</p></footer>
+<script src="../assets/app.js" defer></script>
+</body></html>

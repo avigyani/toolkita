@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en-PH">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Income Tax Calculator Philippines 2026 – TRAIN Law | ToolKita</title>
+<meta name="description" content="Compute Philippine income tax under the TRAIN law table (2023 onwards), after SSS, PhilHealth and Pag-IBIG deductions. See monthly withholding and take-home pay.">
+<link rel="canonical" href="https://avigyani.com/toolkita/tools/income-tax-calculator.html">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="Income Tax Calculator Philippines 2026 – TRAIN Law | ToolKita">
+<meta property="og:description" content="Compute Philippine income tax under the TRAIN law table (2023 onwards), after SSS, PhilHealth and Pag-IBIG deductions. See monthly withholding and take-home pay.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://avigyani.com/toolkita/tools/income-tax-calculator.html">
+<meta property="og:site_name" content="ToolKita">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="stylesheet" href="../assets/style.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2089759388986732" crossorigin="anonymous"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Income Tax Calculator", "url": "https://avigyani.com/toolkita/tools/income-tax-calculator.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "PHP"}, "description": "Compute Philippine income tax under the TRAIN law table (2023 onwards), after SSS, PhilHealth and Pag-IBIG deductions. See monthly withholding and take-home pay."}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much salary is tax-free in the Philippines?", "acceptedAnswer": {"@type": "Answer", "text": "Annual taxable income up to ₱250,000 is taxed at 0% under the TRAIN law table effective January 1, 2023 onwards."}}, {"@type": "Question", "name": "Are SSS, PhilHealth and Pag-IBIG deducted before tax?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Mandatory employee contributions are excluded from taxable compensation, which is why this calculator subtracts them first."}}, {"@type": "Question", "name": "Is my 13th month pay included in taxable income?", "acceptedAnswer": {"@type": "Answer", "text": "Not within the ₱90,000 combined ceiling for 13th month pay and other benefits. Only the excess above ₱90,000 is taxable."}}, {"@type": "Question", "name": "Why does my payslip withholding differ slightly?", "acceptedAnswer": {"@type": "Answer", "text": "Employers withhold using the BIR withholding table per payroll period and then annualize in December (or at separation), so monthly amounts are estimates that get trued up."}}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://avigyani.com/toolkita/"}, {"@type": "ListItem", "position": 2, "name": "Payroll & Benefits", "item": "https://avigyani.com/toolkita/categories/payroll-benefits.html"}, {"@type": "ListItem", "position": 3, "name": "Income Tax Calculator", "item": "https://avigyani.com/toolkita/tools/income-tax-calculator.html"}]}</script>
+</head>
+<body>
+<header class="site"><div class="hwrap">
+<a class="logo" href="../index.html">Tool<span>Kita</span></a>
+<nav class="main" aria-label="Main"><a href="../categories/payroll-benefits.html">Payroll & Benefits</a><a href="../categories/calculators.html">Calculators</a><a href="../categories/image-pdf.html">Image & PDF</a><a href="../categories/text-more.html">Text & More</a><a href="../tools.html">All Tools</a></nav>
+</div></header>
+<main><p class="crumb"><a href="../index.html">Home</a> › <a href="../categories/payroll-benefits.html">Payroll & Benefits</a> › Income Tax Calculator</p><div class="narrow">
+<h1>Income Tax Calculator (TRAIN Law, 2026)</h1>
+<p class="lead">See how much income tax is withheld from your salary under the TRAIN law table, after your SSS, PhilHealth and Pag-IBIG shares.</p>
+<p>Compensation income in the Philippines is taxed under the TRAIN law (Republic Act No. 10963) graduated table in force since January 1, 2023: the first <strong>₱250,000</strong> of annual taxable income is tax-free, then rates rise from <strong>15%</strong> to <strong>35%</strong>. Your mandatory SSS, PhilHealth and Pag-IBIG employee shares are deducted before tax, and 13th month pay is tax-exempt within the ₱90,000 benefits ceiling.</p>
+<p>Example: at ₱25,000 basic salary, your monthly contributions are about ₱1,250 (SSS) + ₱625 (PhilHealth) + ₱200 (Pag-IBIG) = ₱2,075. Annual taxable income is roughly (₱25,000 − ₱2,075) × 12 = ₱275,100, so tax is 15% of the ₱25,100 above ₱250,000 — about ₱3,765 a year, or ₱314 a month.</p>
+<div class="tool"><div class="frow">
+<div class="field"><label for="basic">Monthly basic salary (₱)</label><input id="basic" type="number" min="0" step="any" value="25000" inputmode="decimal"></div>
+<div class="field"><label for="other">Other monthly taxable pay (₱, allowances etc.)</label><input id="other" type="number" min="0" step="any" value="0" inputmode="decimal"></div>
+<div class="field"><label for="months">Months worked in the year</label><input id="months" type="number" min="1" max="12" step="1" value="12" inputmode="numeric"></div></div>
+<button class="act" type="button" onclick="calcTax()">Compute income tax</button>
+<div class="out" id="out" aria-live="polite"></div></div>
+<div class="source"><strong>Rates &amp; source (2026):</strong> TRAIN law (RA 10963) graduated rates effective January 1, 2023 onwards, BIR Revenue Regulations No. 8-2018: <a href="https://bir-cdn.bir.gov.ph/local/pdf/RR%20No.%208-2018.pdf" rel="noopener">bir.gov.ph (RR 8-2018 PDF)</a>.</div>
+<h2>How to use this income tax calculator</h2><ol><li>Enter your monthly basic salary and any regular taxable allowances.</li><li>Adjust months worked if you started or will leave mid-year.</li><li>Compare the withholding estimate with the tax line on your payslip; small differences come from payroll rounding and annualization.</li></ol>
+<h2>TRAIN law income tax table (2023 onwards)</h2>
+<table><tr><th>Annual taxable income</th><th>Tax due</th></tr>
+<tr><td>Not over ₱250,000</td><td>0%</td></tr>
+<tr><td>Over ₱250,000 but not over ₱400,000</td><td>15% of the excess over ₱250,000</td></tr>
+<tr><td>Over ₱400,000 but not over ₱800,000</td><td>₱22,500 + 20% of the excess over ₱400,000</td></tr>
+<tr><td>Over ₱800,000 but not over ₱2,000,000</td><td>₱102,500 + 25% of the excess over ₱800,000</td></tr>
+<tr><td>Over ₱2,000,000 but not over ₱8,000,000</td><td>₱402,500 + 30% of the excess over ₱2,000,000</td></tr>
+<tr><td>Over ₱8,000,000</td><td>₱2,202,500 + 35% of the excess over ₱8,000,000</td></tr></table>
+<p>Only the slice of income inside each bracket is taxed at that bracket's rate — crossing into a higher bracket never taxes your whole salary at the higher rate.</p>
+<h2>Frequently asked questions</h2><div class="faq"><details><summary>How much salary is tax-free in the Philippines?</summary><p>Annual taxable income up to ₱250,000 is taxed at 0% under the TRAIN law table effective January 1, 2023 onwards.</p></details><details><summary>Are SSS, PhilHealth and Pag-IBIG deducted before tax?</summary><p>Yes. Mandatory employee contributions are excluded from taxable compensation, which is why this calculator subtracts them first.</p></details><details><summary>Is my 13th month pay included in taxable income?</summary><p>Not within the ₱90,000 combined ceiling for 13th month pay and other benefits. Only the excess above ₱90,000 is taxable.</p></details><details><summary>Why does my payslip withholding differ slightly?</summary><p>Employers withhold using the BIR withholding table per payroll period and then annualize in December (or at separation), so monthly amounts are estimates that get trued up.</p></details></div>
+<div class="share" aria-label="Share this tool">
+<a href="https://www.facebook.com/sharer/sharer.php?u=" onclick="this.href+=encodeURIComponent(location.href)" target="_blank" rel="noopener">Share on Facebook</a>
+<a href="https://twitter.com/intent/tweet?text=Income%20Tax%20Calculator&amp;url=" onclick="this.href+=encodeURIComponent(location.href)" target="_blank" rel="noopener">Share on X</a>
+<button type="button" id="copyLink">Copy link</button></div>
+<h2>Related tools</h2><div class="grid"><a class="card" href="sss-contribution-calculator.html"><span class="tag">Payroll & Benefits</span><h3>SSS Contribution Calculator</h3><p>Compute your 2026 SSS contribution: monthly salary credit, employee share (5%), employer share (10%) plus EC. Free, no login.</p></a><a class="card" href="philhealth-contribution-calculator.html"><span class="tag">Payroll & Benefits</span><h3>PhilHealth Contribution Calculator</h3><p>Compute your 2026 PhilHealth premium: 5% of monthly basic salary, ₱10,000 floor and ₱100,000 ceiling, split equally with your employer.</p></a><a class="card" href="pag-ibig-contribution-calculator.html"><span class="tag">Payroll & Benefits</span><h3>Pag-IBIG Contribution Calculator</h3><p>Compute your Pag-IBIG (HDMF) contribution: 2% of monthly compensation up to the ₱10,000 maximum fund salary — ₱200 from you, ₱200 from your employer.</p></a><a class="card" href="13th-month-pay-calculator.html"><span class="tag">Payroll & Benefits</span><h3>13th Month Pay Calculator</h3><p>Compute your 13th month pay using the DOLE formula: total basic salary earned in the year divided by 12. For full-year, new-hire and resigned employees.</p></a></div>
+</div><script>
+function trainTax(t){var b=[[250000,0,0],[400000,0,0.15],[800000,22500,0.20],[2000000,102500,0.25],[8000000,402500,0.30],[Infinity,2202500,0.35]];
+ var prev=0;for(var i=0;i<b.length;i++){if(t<=b[i][0]){return b[i][1]+(t-prev)*b[i][2];}prev=b[i][0];}return 0;}
+function calcTax(){var basic=num('basic'),other=num('other'),months=Math.min(12,Math.max(1,num('months')||12));
+ var msc=Math.min(35000,Math.max(5000,Math.round(basic/500)*500));
+ var sss=msc*0.05, ph=Math.min(100000,Math.max(10000,basic))*0.025, pi=Math.min(basic,10000)*(basic<=1500?0.01:0.02);
+ var contrib=sss+ph+pi, taxable=Math.max(0,(basic+other-contrib)*months), tax=trainTax(taxable);
+ var monthlyTax=tax/months, takeHome=basic+other-contrib-monthlyTax;
+ setOut('out','<p class="big">'+peso(monthlyTax)+' <span style="font-size:16px;font-weight:600">estimated monthly withholding tax</span></p>'+
+ rows([['SSS share',peso(sss)],['PhilHealth share',peso(ph)],['Pag-IBIG share',peso(pi)],
+ ['Annual taxable income',peso(taxable)],['Annual income tax',peso(tax)],
+ ['Effective tax rate',(taxable? (tax/taxable*100).toFixed(2):'0.00')+'%'],
+ ['Estimated monthly take-home pay',peso(takeHome)]])+
+ '<p class="note">Estimate for a single employer with no other income. 13th month pay within the \u20B190,000 ceiling is excluded; de minimis benefits and minimum-wage exemptions are not modelled.</p>');}
+calcTax();</script></main>
+<footer class="site"><div class="fwrap">
+<div><h3>ToolKita</h3><p>Free calculators and tools for Filipino workers, students and families. No login, no sign-up — everything runs in your browser.</p></div>
+<div><h3>Popular tools</h3><a href="../tools/sss-contribution-calculator.html">SSS Contribution Calculator</a><a href="../tools/philhealth-contribution-calculator.html">PhilHealth Contribution Calculator</a><a href="../tools/pag-ibig-contribution-calculator.html">Pag-IBIG Contribution Calculator</a><a href="../tools/13th-month-pay-calculator.html">13th Month Pay Calculator</a><a href="../tools/final-pay-calculator.html">Final Pay Calculator</a><a href="../tools/income-tax-calculator.html">Income Tax Calculator</a><a href="../tools/id-photo-maker.html">ID Photo Maker (2x2 / 1x1)</a><a href="../tools/gpa-calculator.html">GPA / GWA Calculator</a></div>
+<div><h3>Categories</h3><a href="../categories/payroll-benefits.html">Payroll & Benefits</a><a href="../categories/calculators.html">Calculators</a><a href="../categories/image-pdf.html">Image & PDF</a><a href="../categories/text-more.html">Text & More</a></div>
+<div><h3>Site</h3><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../faq.html">FAQ</a><a href="../privacy.html">Privacy Policy</a><a href="../terms.html">Terms &amp; Refund Policy</a></div>
+</div><p class="copy">© <span id="yr">2026</span> ToolKita. Estimates only — always confirm official amounts with SSS, PhilHealth, Pag-IBIG, BIR or DOLE.</p></footer>
+<script src="../assets/app.js" defer></script>
+</body></html>

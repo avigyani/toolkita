@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en-PH">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pag-IBIG Contribution Calculator 2026 – ₱200 Maximum | ToolKita</title>
+<meta name="description" content="Compute your Pag-IBIG (HDMF) contribution: 2% of monthly compensation up to the ₱10,000 maximum fund salary — ₱200 from you, ₱200 from your employer.">
+<link rel="canonical" href="https://avigyani.com/toolkita/tools/pag-ibig-contribution-calculator.html">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="Pag-IBIG Contribution Calculator 2026 – ₱200 Maximum | ToolKita">
+<meta property="og:description" content="Compute your Pag-IBIG (HDMF) contribution: 2% of monthly compensation up to the ₱10,000 maximum fund salary — ₱200 from you, ₱200 from your employer.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://avigyani.com/toolkita/tools/pag-ibig-contribution-calculator.html">
+<meta property="og:site_name" content="ToolKita">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="stylesheet" href="../assets/style.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2089759388986732" crossorigin="anonymous"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Pag-IBIG Contribution Calculator", "url": "https://avigyani.com/toolkita/tools/pag-ibig-contribution-calculator.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "PHP"}, "description": "Compute your Pag-IBIG (HDMF) contribution: 2% of monthly compensation up to the ₱10,000 maximum fund salary — ₱200 from you, ₱200 from your employer."}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why is my Pag-IBIG deduction exactly ₱200?", "acceptedAnswer": {"@type": "Answer", "text": "Because 2% is computed only up to the ₱10,000 maximum fund salary: 2% × ₱10,000 = ₱200. Earning more does not raise the mandatory amount."}}, {"@type": "Question", "name": "When did it change from ₱100 to ₱200?", "acceptedAnswer": {"@type": "Answer", "text": "In February 2024, Pag-IBIG Fund Circular No. 460 doubled the maximum fund salary from ₱5,000 to ₱10,000, so the standard share rose from ₱100 to ₱200 on each side."}}, {"@type": "Question", "name": "Can I contribute more than ₱200?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. You may upgrade your regular savings or join the voluntary MP2 program, which usually earns a higher dividend. The ₱200 is only the mandatory minimum for most employees."}}, {"@type": "Question", "name": "I am self-employed. How much do I pay?", "acceptedAnswer": {"@type": "Answer", "text": "You shoulder both shares: up to ₱400 a month at the ₱10,000 cap. OFWs without a Philippine employer pay their own ₱200 share."}}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://avigyani.com/toolkita/"}, {"@type": "ListItem", "position": 2, "name": "Payroll & Benefits", "item": "https://avigyani.com/toolkita/categories/payroll-benefits.html"}, {"@type": "ListItem", "position": 3, "name": "Pag-IBIG Contribution Calculator", "item": "https://avigyani.com/toolkita/tools/pag-ibig-contribution-calculator.html"}]}</script>
+</head>
+<body>
+<header class="site"><div class="hwrap">
+<a class="logo" href="../index.html">Tool<span>Kita</span></a>
+<nav class="main" aria-label="Main"><a href="../categories/payroll-benefits.html">Payroll & Benefits</a><a href="../categories/calculators.html">Calculators</a><a href="../categories/image-pdf.html">Image & PDF</a><a href="../categories/text-more.html">Text & More</a><a href="../tools.html">All Tools</a></nav>
+</div></header>
+<main><p class="crumb"><a href="../index.html">Home</a> › <a href="../categories/payroll-benefits.html">Payroll & Benefits</a> › Pag-IBIG Contribution Calculator</p><div class="narrow">
+<h1>Pag-IBIG Contribution Calculator (2026)</h1>
+<p class="lead">Most employees pay ₱200 a month to Pag-IBIG, matched by ₱200 from the employer. Check your exact share here.</p>
+<p>Pag-IBIG (Home Development Mutual Fund) regular savings are <strong>2% of your monthly compensation</strong> from you and <strong>2% from your employer</strong> — but only on pay up to the <strong>₱10,000 maximum fund salary</strong>. That cap, raised from ₱5,000 in February 2024, is why the standard deduction is exactly <strong>₱200 + ₱200 = ₱400</strong> for anyone earning ₱10,000 or more.</p>
+<p>If you earn less than ₱10,000, the 2% applies to your actual pay: at ₱8,000 you pay ₱160 and your employer adds ₱160. Employees earning ₱1,500 or less contribute only 1%.</p>
+<div class="tool"><div class="frow">
+<div class="field"><label for="salary">Monthly compensation (₱)</label><input id="salary" type="number" min="0" step="any" value="25000" inputmode="decimal"></div>
+<div class="field"><label for="mtype">Member type</label><select id="mtype">
+<option value="employed">Employed</option>
+<option value="self">Self-employed</option>
+<option value="ofw">OFW (no Philippine employer)</option></select></div></div>
+<button class="act" type="button" onclick="calcPI()">Compute Pag-IBIG contribution</button>
+<div class="out" id="out" aria-live="polite"></div></div>
+<div class="source"><strong>Rates &amp; source (2026):</strong> 2% employee / 2% employer (1% employee at ₱1,500 and below) on a maximum fund salary of ₱10,000 since February 2024, Pag-IBIG Fund Circular No. 460 under RA 9679; unchanged in 2026. Official site: <a href="https://www.pagibigfund.gov.ph" rel="noopener">pagibigfund.gov.ph</a>.</div>
+<h2>How to use this pag-ibig contribution calculator</h2><ol><li>Enter your monthly compensation (basic pay plus cost-of-living allowance).</li><li>Pick your member type.</li><li>If you earn ₱10,000 or more and are employed, expect ₱200 deducted and ₱200 added by your employer.</li></ol>
+<h2>Pag-IBIG contribution examples</h2>
+<table><tr><th>Monthly compensation</th><th class="num">Employee</th><th class="num">Employer</th><th class="num">Total</th></tr>
+<tr><td>₱1,500</td><td class="num">₱15.00 (1%)</td><td class="num">₱30.00</td><td class="num">₱45.00</td></tr>
+<tr><td>₱5,000</td><td class="num">₱100.00</td><td class="num">₱100.00</td><td class="num">₱200.00</td></tr>
+<tr><td>₱8,000</td><td class="num">₱160.00</td><td class="num">₱160.00</td><td class="num">₱320.00</td></tr>
+<tr><td>₱10,000 and above</td><td class="num">₱200.00</td><td class="num">₱200.00</td><td class="num">₱400.00</td></tr></table>
+<p>Your Pag-IBIG regular savings earn annual dividends and are returned with the employer share when your membership matures or you qualify for withdrawal — it works like a forced savings account, not a tax.</p>
+<h2>Frequently asked questions</h2><div class="faq"><details><summary>Why is my Pag-IBIG deduction exactly ₱200?</summary><p>Because 2% is computed only up to the ₱10,000 maximum fund salary: 2% × ₱10,000 = ₱200. Earning more does not raise the mandatory amount.</p></details><details><summary>When did it change from ₱100 to ₱200?</summary><p>In February 2024, Pag-IBIG Fund Circular No. 460 doubled the maximum fund salary from ₱5,000 to ₱10,000, so the standard share rose from ₱100 to ₱200 on each side.</p></details><details><summary>Can I contribute more than ₱200?</summary><p>Yes. You may upgrade your regular savings or join the voluntary MP2 program, which usually earns a higher dividend. The ₱200 is only the mandatory minimum for most employees.</p></details><details><summary>I am self-employed. How much do I pay?</summary><p>You shoulder both shares: up to ₱400 a month at the ₱10,000 cap. OFWs without a Philippine employer pay their own ₱200 share.</p></details></div>
+<div class="share" aria-label="Share this tool">
+<a href="https://www.facebook.com/sharer/sharer.php?u=" onclick="this.href+=encodeURIComponent(location.href)" target="_blank" rel="noopener">Share on Facebook</a>
+<a href="https://twitter.com/intent/tweet?text=Pag-IBIG%20Contribution%20Calculator&amp;url=" onclick="this.href+=encodeURIComponent(location.href)" target="_blank" rel="noopener">Share on X</a>
+<button type="button" id="copyLink">Copy link</button></div>
+<h2>Related tools</h2><div class="grid"><a class="card" href="sss-contribution-calculator.html"><span class="tag">Payroll & Benefits</span><h3>SSS Contribution Calculator</h3><p>Compute your 2026 SSS contribution: monthly salary credit, employee share (5%), employer share (10%) plus EC. Free, no login.</p></a><a class="card" href="philhealth-contribution-calculator.html"><span class="tag">Payroll & Benefits</span><h3>PhilHealth Contribution Calculator</h3><p>Compute your 2026 PhilHealth premium: 5% of monthly basic salary, ₱10,000 floor and ₱100,000 ceiling, split equally with your employer.</p></a><a class="card" href="13th-month-pay-calculator.html"><span class="tag">Payroll & Benefits</span><h3>13th Month Pay Calculator</h3><p>Compute your 13th month pay using the DOLE formula: total basic salary earned in the year divided by 12. For full-year, new-hire and resigned employees.</p></a><a class="card" href="final-pay-calculator.html"><span class="tag">Payroll & Benefits</span><h3>Final Pay Calculator</h3><p>Estimate your final pay (last pay): unpaid salary, pro-rated 13th month pay and unused leave conversion. DOLE requires release within 30 days.</p></a></div>
+</div><script>
+function calcPI(){var s=num('salary'),t=document.getElementById('mtype').value;
+ var base=Math.min(s,10000), rate=(s<=1500)?0.01:0.02, ee=base*rate, er=base*0.02;
+ var p=[['Fund salary counted (capped at \u20B110,000)',peso(base)],['Your rate',(rate*100)+'%']];
+ if(t==='employed'){p.push(['Your share',peso(ee)],['Employer share (2%)',peso(er)],['Total credited monthly',peso(ee+er)]);}
+ else if(t==='self'){p.push(['You pay both shares',peso(ee+er)]);}
+ else{p.push(['You pay',peso(ee)]);}
+ var mine=(t==='self')?ee+er:ee;
+ setOut('out','<p class="big">'+peso(mine)+' <span style="font-size:16px;font-weight:600">your monthly Pag-IBIG payment</span></p>'+rows(p)+
+ '<p class="note">Voluntary extra savings (MP2 or upgraded regular savings) are on top of this mandatory amount.</p>');}
+calcPI();</script></main>
+<footer class="site"><div class="fwrap">
+<div><h3>ToolKita</h3><p>Free calculators and tools for Filipino workers, students and families. No login, no sign-up — everything runs in your browser.</p></div>
+<div><h3>Popular tools</h3><a href="../tools/sss-contribution-calculator.html">SSS Contribution Calculator</a><a href="../tools/philhealth-contribution-calculator.html">PhilHealth Contribution Calculator</a><a href="../tools/pag-ibig-contribution-calculator.html">Pag-IBIG Contribution Calculator</a><a href="../tools/13th-month-pay-calculator.html">13th Month Pay Calculator</a><a href="../tools/final-pay-calculator.html">Final Pay Calculator</a><a href="../tools/income-tax-calculator.html">Income Tax Calculator</a><a href="../tools/id-photo-maker.html">ID Photo Maker (2x2 / 1x1)</a><a href="../tools/gpa-calculator.html">GPA / GWA Calculator</a></div>
+<div><h3>Categories</h3><a href="../categories/payroll-benefits.html">Payroll & Benefits</a><a href="../categories/calculators.html">Calculators</a><a href="../categories/image-pdf.html">Image & PDF</a><a href="../categories/text-more.html">Text & More</a></div>
+<div><h3>Site</h3><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../faq.html">FAQ</a><a href="../privacy.html">Privacy Policy</a><a href="../terms.html">Terms &amp; Refund Policy</a></div>
+</div><p class="copy">© <span id="yr">2026</span> ToolKita. Estimates only — always confirm official amounts with SSS, PhilHealth, Pag-IBIG, BIR or DOLE.</p></footer>
+<script src="../assets/app.js" defer></script>
+</body></html>
